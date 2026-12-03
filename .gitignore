@@ -1,0 +1,9 @@
+﻿# KiCad
+*-backups/
+*.lck
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*-bak
+*.bak
+vector-drafts/

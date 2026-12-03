@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "sterownik_co-parts")(type "KiCad")(uri "${KIPRJMOD}/sterownik_co-parts.pretty")(options "")(descr "Drawn for this project"))
+)
