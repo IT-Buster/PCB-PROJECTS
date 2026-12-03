@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "es32g15")(type "KiCad")(uri "${KIPRJMOD}/es32g15.pretty")(options "")(descr "ES32G15 - footprinty projektu"))
+)
